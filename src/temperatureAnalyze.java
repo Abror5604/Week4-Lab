@@ -1,6 +1,6 @@
 public class temperatureAnalyze {
     private String location;
-    private double reading=0; // This holds the 'state' of the temperature
+    private double reading=0;
 
     temperatureAnalyze(String location, double reading){
         this.location = location;
@@ -18,6 +18,6 @@ public class temperatureAnalyze {
         else{
             return 0;
         }
-        return this.reading; // Return the current valid reading
+        return this.reading;
     }
 }
